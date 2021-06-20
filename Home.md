@@ -51,7 +51,7 @@
 
  {
      "CLASS_NAME":"Node JS",
-     "INSTRUCTOR":"Shah3zhfe" // UID of the instructor
+     "INSTRUCTOR":"Shah3zhfe"
 
 }
 
